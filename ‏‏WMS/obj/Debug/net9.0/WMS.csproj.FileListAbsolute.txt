@@ -1,0 +1,25 @@
+C:\Users\HP\Desktop\wms\obj\Debug\net9.0\WMS.csproj.AssemblyReference.cache
+C:\Users\HP\Desktop\wms\obj\Debug\net9.0\WMS.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\HP\Desktop\wms\obj\Debug\net9.0\WMS.AssemblyInfoInputs.cache
+C:\Users\HP\Desktop\wms\obj\Debug\net9.0\WMS.AssemblyInfo.cs
+C:\Users\HP\Desktop\wms\obj\Debug\net9.0\WMS.csproj.CoreCompileInputs.cache
+C:\Users\HP\Desktop\wms\bin\Debug\net9.0\WMS.exe
+C:\Users\HP\Desktop\wms\bin\Debug\net9.0\WMS.deps.json
+C:\Users\HP\Desktop\wms\bin\Debug\net9.0\WMS.runtimeconfig.json
+C:\Users\HP\Desktop\wms\bin\Debug\net9.0\WMS.dll
+C:\Users\HP\Desktop\wms\bin\Debug\net9.0\WMS.pdb
+C:\Users\HP\Desktop\wms\bin\Debug\net9.0\Spectre.Console.dll
+C:\Users\HP\Desktop\wms\obj\Debug\net9.0\WMS.csproj.Up2Date
+C:\Users\HP\Desktop\wms\obj\Debug\net9.0\WMS.dll
+C:\Users\HP\Desktop\wms\obj\Debug\net9.0\refint\WMS.dll
+C:\Users\HP\Desktop\wms\obj\Debug\net9.0\WMS.pdb
+C:\Users\HP\Desktop\wms\obj\Debug\net9.0\WMS.genruntimeconfig.cache
+C:\Users\HP\Desktop\wms\obj\Debug\net9.0\ref\WMS.dll
+C:\Users\HP\Desktop\‏‏WMS - نسخة (2)\‏‏WMS - نسخة (2)\obj\Debug\net9.0\WMS.csproj.AssemblyReference.cache
+C:\Users\HP\Desktop\‏‏WMS - نسخة (2)\‏‏WMS - نسخة (2)\obj\Debug\net9.0\WMS.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\HP\Desktop\‏‏WMS - نسخة (2)\‏‏WMS - نسخة (2)\obj\Debug\net9.0\WMS.AssemblyInfoInputs.cache
+C:\Users\HP\Desktop\‏‏WMS - نسخة (2)\‏‏WMS - نسخة (2)\obj\Debug\net9.0\WMS.AssemblyInfo.cs
+C:\Users\HP\Desktop\‏‏WMS - نسخة (2)\‏‏WMS - نسخة (2)\obj\Debug\net9.0\WMS.csproj.CoreCompileInputs.cache
+C:\Users\HP\Desktop\‏‏WMS - نسخة (2)\‏‏WMS - نسخة (2)\obj\Debug\net9.0\WMS.dll
+C:\Users\HP\Desktop\‏‏WMS - نسخة (2)\‏‏WMS - نسخة (2)\obj\Debug\net9.0\refint\WMS.dll
+C:\Users\HP\Desktop\‏‏WMS - نسخة (2)\‏‏WMS - نسخة (2)\obj\Debug\net9.0\WMS.pdb

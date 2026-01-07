@@ -1,0 +1,27 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net9.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Compile Include="bin\debug\net9.0\data\invoices.txt" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Content Include="bin\debug\net9.0\data\categories.txt" />
+    <Content Include="bin\debug\net9.0\data\alerts.txt" />
+    <Content Include="bin\debug\net9.0\data\orders.txt" />
+    <Content Include="bin\debug\net9.0\data\products.txt" />
+    <Content Include="bin\debug\net9.0\data\returns.txt" />
+    <Content Include="bin\debug\net9.0\data\users.txt" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Spectre.Console" Version="0.54.0" />
+  </ItemGroup>
+
+</Project>

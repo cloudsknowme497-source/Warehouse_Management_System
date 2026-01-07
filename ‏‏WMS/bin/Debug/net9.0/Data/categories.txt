@@ -1,0 +1,4 @@
+1|Clothes
+2|Electronic
+4|Food
+5|Drink
